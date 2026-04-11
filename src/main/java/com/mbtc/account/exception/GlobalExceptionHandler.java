@@ -29,8 +29,8 @@ public class GlobalExceptionHandler {
         return ResponseEntity.badRequest().body(r);
     }
 
-    @ExceptionHandler(ChangeSetPersister.NotFoundException.class)
-    public ResponseEntity<Response> handleNotFound(ChangeSetPersister.NotFoundException ex) {
+    @ExceptionHandler(NotFoundException.class)
+    public ResponseEntity<Response> handleNotFound(NotFoundException ex) {
 
         Response r = new Response();
         r.setTransactionStatusCode(401);

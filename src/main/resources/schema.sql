@@ -5,7 +5,8 @@ CREATE TABLE CUSTOMER (
                           CUSTOMER_MOBILE VARCHAR(20) NOT NULL,
                           CUSTOMER_EMAIL VARCHAR(50) NOT NULL,
                           ADDRESS1 VARCHAR(100) NOT NULL,
-                          ADDRESS2 VARCHAR(100)
+                          ADDRESS2 VARCHAR(100),
+                          ACCOUNT_TYPE VARCHAR(20) NOT NULL
 );
 
 -- ACCOUNT TABLE

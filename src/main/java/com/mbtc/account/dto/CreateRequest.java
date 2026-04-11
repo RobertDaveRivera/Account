@@ -13,7 +13,6 @@ public class CreateRequest {
     @NotBlank(message = "address1 is required")
     private String address1;
     private String address2;
-    @NotBlank(message = "accountType is required")
     private AccountType accountType;
 
     public String getCustomerName() {
